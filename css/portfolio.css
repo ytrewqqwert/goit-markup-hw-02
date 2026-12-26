@@ -1,0 +1,18 @@
+#portfolio h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.0;
+  text-align: center;
+  color: 2e2F42;
+}
+#portfolio h3 {
+  color: #2e2f42;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.5;
+}
+#portfolio p {
+  color: #434455;
+  font-size: 16px;
+  line-height: 1.5;
+}
