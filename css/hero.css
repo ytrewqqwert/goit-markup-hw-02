@@ -1,11 +1,11 @@
-#hero {
+.hero {
   background-color: #2e2f42;
 }
-#hero h1 {
+.hero h1 {
   text-align: center;
   color: #ffffff;
 }
-#hero button {
+.hero button {
   background-color: #4d5ae5;
   color: #ffffff;
   cursor: pointer;
