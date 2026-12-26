@@ -3,13 +3,16 @@
 }
 .footer p {
   color: #f4f4fd;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  font-size: 16px;
 }
 .footer-logo {
   color: #f4f4fd;
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.5;
+  line-height: 1.33;
   letter-spacing: 0.03em;
 }
 .footer-logo span {
