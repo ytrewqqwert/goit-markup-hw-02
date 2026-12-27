@@ -6,7 +6,7 @@
   color: #ffffff;
   font-size: 56px;
   letter-spacing: 0.02em;
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.07;
 }
 .button {
@@ -16,6 +16,7 @@
   font-size: 16px;
   letter-spacing: 0.04em;
   line-height: 1.5;
+  font-weight: 500;
 }
 .button:hover,
 .button:focus {
